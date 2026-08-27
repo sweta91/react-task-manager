@@ -1,7 +1,8 @@
-function Heading() {
+function Heading(props) {
+  console.log(props);
     let title = "This is sweta.";
   return (
-    <h1>{title}</h1>
+    <h1>{title}, {props.name},{props.color}</h1>
   );
 }
 
